@@ -4,8 +4,6 @@ description: This is a special file related assignment_2_templates.
 file: /courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/8dc5cafb2e522692d1c3074337e8ac6f_Assignment_2_Templates.zip
 file_size: 2923223
 file_type: application/zip
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

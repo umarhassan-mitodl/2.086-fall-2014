@@ -5,8 +5,6 @@ description: This is a special file that contains information related to basebal
 file: /courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/3adc711673de38d82d071c742d7ade53_2.086BaseballSimulator1.zip
 file_size: 638250
 file_type: application/zip
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

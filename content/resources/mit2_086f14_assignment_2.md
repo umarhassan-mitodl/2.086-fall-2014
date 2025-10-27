@@ -4,8 +4,6 @@ description: This file contains information regarding assignment 2.
 file: /courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/e500bec3d68e21d5848949dc277d5cf5_MIT2_086F14_Assignment_2.pdf
 file_size: 283456
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

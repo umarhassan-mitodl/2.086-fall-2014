@@ -5,8 +5,6 @@ description: This is a resource file that contains information regarding least s
 file: /courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/71e6da039bd46876ca0fd4ea84380f53_MIT2_086F14_MiniQuiz5.pdf
 file_size: 191690
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

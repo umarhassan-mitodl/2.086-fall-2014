@@ -4,8 +4,6 @@ description: This is a special file related matlab sparse and backslash.
 file: /courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/8933663bd88e7f3b47910f2014a6ade7_Matlab_Sparse_and_Backslash.m
 file_size: 1147
 file_type: text/x-objcsrc
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

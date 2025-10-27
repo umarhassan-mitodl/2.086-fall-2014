@@ -5,8 +5,6 @@ description: This is a resource file that contains information regarding nutshel
 file: /courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/e7c25f46e290c0fbf53996a3d1539c8a_MIT2_086F14_MiniQuiz2.pdf
 file_size: 174066
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
