@@ -63,7 +63,7 @@ Note: To launch a GUI\_NAME\_gui.p", you should enter NAME\_gui in the MATLAB co
 
 {{% resource_link "068775dc-a10e-75da-bec9-e5eedd4b5dcf" "Numerical Treatment of Initial Value Problem (IVP) Ordinary Differential Equations (ODEs) (PDF)" %}}
 
-[Stability: ODEs and Eigenproblems (Video)](https://ocw-studio.odl.mit.edu/courses/res-tll-004-stem-concept-videos-fall-2013/resources/stability-analysis)    
+{{% resource_link "a85e61a2-dc6e-41bd-92bf-c24fe5088628" "Stability: ODEs and Eigenproblems (Video)" %}}    
 (The first few minutes of the video address a topic beyond our 2.086 coverage, but the remainder of the video is germane to 2.086 and, in particular, directly relevant to Question 6 of Assignment 4.)
 
 {{< tdclose >}}{{< tdopen >}}
